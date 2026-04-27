@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:padding="40dp"
+    android:gravity="center_horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/login"
+        android:contentDescription="@string/imagen_login"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/iniciar_seccion"
+        android:textSize="24sp"
+         />
+
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        app:startIconDrawable="@drawable/iconperson"
+        app:helperText="* requerido"
+        app:helperTextTextColor="@color/rojo"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/eTUser"
+            android:layout_width="match_parent"
+            android:paddingStart="40dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/nombre_usuario" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+        app:startIconDrawable="@drawable/logo"
+        app:helperText="* requerido"
+        app:helperTextTextColor="@color/rojo"
+        app:endIconMode="password_toggle"
+        >
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/eTPassw"
+            android:layout_width="match_parent"
+            android:paddingStart="40dp"
+            android:layout_height="wrap_content"
+            android:hint="@string/clave" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:layout_width="320dp"
+        android:layout_height="wrap_content"
+
+        android:onClick="VerificarDatos"
+        android:text="@string/ingresar"
+        android:background="@drawable/degradado"
+        android:backgroundTint="@null"
+        />
+    
+    
+
+</LinearLayout>

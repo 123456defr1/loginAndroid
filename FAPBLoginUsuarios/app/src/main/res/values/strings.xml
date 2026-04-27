@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FAPBLoginUsuarios</string>
+    <string name="imagen_login">imagen login</string>
+    <string name="nombre_usuario">nombre usuario</string>
+    <string name="iniciar_seccion">Iniciar Seccion</string>
+    <string name="clave">clave</string>
+    <string name="ingresar">Ingresar</string>
+</resources>
